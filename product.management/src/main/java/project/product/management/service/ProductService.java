@@ -7,8 +7,8 @@ import project.product.management.entity.Product;
 public interface ProductService {
 	String addProduct(Product prod);
 	String updateProduct(Product prod);
-	String deleteProduct(Long prod);
-	Product ViewProduct(Long prod);
+	String deleteProduct(Long prodId);
+	Product ViewProduct(Long prodId);
 	
 	List<Product> viewAllProducts();
 }
